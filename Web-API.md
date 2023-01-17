@@ -13,7 +13,7 @@ From there you can see in Swagger all the available endpoints.
 So the initial data source was the time honoured AdventureWorks, 2019 version to be precise. So I used ef core and created by DB code first creating my DB classes to create the new DB schema I based on some AdventureWorks tables. 
 
 I found that is SSMS I could do a SELECT and parse it into json:
-`SELECT 
+SELECT 
 	p.[Name],
 	pd.[Description],
 	p.ProductSubcategoryID,
@@ -43,4 +43,4 @@ WHERE
 		'EN'
 	)
 FOR JSON PATH, 
-	INCLUDE_NULL_VALUES`
+	INCLUDE_NULL_VALUES
