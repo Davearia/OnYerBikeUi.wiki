@@ -17,6 +17,7 @@ So as I'm new to Angular the UI solution was the big challenge for me.
 
    - Learned quite a lot of useful Angular CLI commands whilst working with CLI in VS Code
    - Angular decorators
+      - gv
         
        
      
