@@ -9,3 +9,38 @@ By running this Web API in Visual Studio on the initial start it will attempt to
 Edit it accordingly if you want it somewhere other than local.
 
 From there you can see in Swagger all the available endpoints.
+
+So the initial data source was the time honoured AdventureWorks, 2019 version to be precise. So I used ef core and created by DB code first creating my DB classes to create the new DB schema I based on some AdventureWorks tables. 
+
+I found that is SSMS I could do a SELECT and parse it into json:
+`SELECT 
+	p.[Name],
+	pd.[Description],
+	p.ProductSubcategoryID,
+    p.[ProductNumber], 	
+    p.[ListPrice],
+  	p.[Size],
+  	p.[Weight],
+	pp.[ThumbNailPhoto],
+    pp.[ThumbnailPhotoFileName],
+    pp.[LargePhoto],
+    pp.[LargePhotoFileName]
+FROM 
+	Production.Product p 
+	INNER JOIN [Production].[ProductProductPhoto] ppp
+		ON p.ProductID = ppp.ProductID
+	INNER JOIN [Production].[ProductPhoto] pp
+		ON ppp.ProductPhotoID = pp.ProductPhotoID
+	INNER JOIN Production.ProductModel pm
+		ON pm.ProductModelID = p.ProductModelID
+	INNER JOIN Production.ProductModelProductDescriptionCulture pmp
+		ON pmp.ProductModelID = pm.ProductModelID
+	INNER JOIN Production.ProductDescription pd
+		ON pd.ProductDescriptionID = pmp.ProductDescriptionID
+WHERE
+	pmp.CultureID IN
+	(
+		'EN'
+	)
+FOR JSON PATH, 
+	INCLUDE_NULL_VALUES`
