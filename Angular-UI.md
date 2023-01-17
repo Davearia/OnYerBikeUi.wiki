@@ -33,7 +33,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
    - Use bootstrap and font awesome to give styling to mark up
    - Write service classes to perform CRUD restful service calls to the Web API using the http client
    - Implement URL guarding to only allow access to routes that is permitted
-   - Used *ngFor and *ngForm to write the order form details Template that enforces validation and upon completion posts the from to its Component
+   - Used ***ngFor** and ***ngForm** to write the order form details Template that enforces validation and upon completion posts the from to its Component
    - Learned enough Typescript to allow me to be able to code things such as querying data by using **filter**, **find** and **includes** Typescript methods
 
 **Tasks that are yet still undone**
