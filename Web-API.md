@@ -48,4 +48,28 @@ FOR JSON PATH,
 ```
 So in the case of Products this query was the end result of my Products entity class
 
-Generating all these json files allows me to easily seed all the data on start up.
+Generating all these json files allows me to easily seed all the data on the initial start up of the Web API. Example code from: OnYerBikeWebApi\Data\Seeding\DataInitialiser.cs
+
+```
+private static void SeedProductData(BikeShopDbContext context, string rootPath)
+{
+    if (!context.Products.Any())
+    {
+        var filePath = rootPath + "Products.json";
+        var productsJson = File.ReadAllText(filePath);
+
+        if (productsJson != null)
+        {
+            var products = JsonConvert.DeserializeObject<List<Product>>(productsJson);
+
+            if (products != null)
+            {
+                context.Products.AddRange(products);
+            }
+        }
+
+        context.SaveChanges();
+    }
+}
+```
+
