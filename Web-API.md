@@ -46,5 +46,6 @@ WHERE
 FOR JSON PATH, 
 	INCLUDE_NULL_VALUES
 ```
+So in the case of Products this query was the end result of my Products entity class
 
-gfdgdfgdfggfgdf
+Generating all these json files allows me to easily seed all the data on start up.
