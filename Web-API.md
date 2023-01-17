@@ -6,9 +6,7 @@ By running this Web API in Visual Studio on the initial start it will attempt to
     "AppDb": "data source=(local);initial catalog=OnYerBike;Integrated Security=True;Encrypt=False;"
   }`
 
-Edit it accordingly if you want it somewhere other than local.
-
-From there you can see in Swagger all the available endpoints.
+Edit it accordingly if you want it somewhere other than local. From there you can see in Swagger all the available endpoints.
 
 So the initial data source was the time honoured AdventureWorks, 2019 version to be precise. So I used ef core and created by DB code first creating my DB classes to create the new DB schema I based on some AdventureWorks tables. 
 
@@ -46,7 +44,7 @@ WHERE
 FOR JSON PATH, 
 	INCLUDE_NULL_VALUES
 ```
-So in the case of Products this query was the end result of my Products entity class
+So in the case of Products this query was the basis of my Products entity class
 
 Generating all these json files allows me to easily seed all the data on the initial start up of the Web API. Example code from: OnYerBikeWebApi\Data\Seeding\DataInitialiser.cs
 
