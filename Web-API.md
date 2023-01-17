@@ -44,6 +44,6 @@ WHERE
 		'EN'
 	)
 FOR JSON PATH, 
-	INCLUDE_NULL_VALUES
+	INCLUDE_NULL_VALUES```
 
 gfdgdfgdfggfgdf
