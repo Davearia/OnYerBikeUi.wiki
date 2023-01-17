@@ -12,7 +12,7 @@ Having got a good way through this project in days rather than the weeks I envis
 
 Compared to say ASP.NET MVC there a less moving parts in a Angular solution which is always good. Similarly there seems to be less code needed to written in Angular to get the same functionality as you in other languages/technologies.
 
-I resisted posting of forums so far on this project just to see if I could just "work it out" and it must be reasonably intuitive as so far I've managed to need to do so.
+I resisted posting of forums so far on this project just to see if I could just "work it out". It must be reasonably intuitive as so far I've managed not to need to do so.
 
 There is a lot more to learn on this I know but it's a good start for me anyway! 
 
