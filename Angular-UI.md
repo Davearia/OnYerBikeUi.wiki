@@ -27,11 +27,12 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
       - *ngModel
       - *ngForm
    - Use Angular routing with routing parameters
+   - 
    - Calling Component events from its Template
    - 1 and 2 way property/data binding
    - Use bootstrap and font awesome to give styling to mark up
-   - Write service classes to perform CRUD restful service calls to the Web API
-   - Implement URL guarding to only allow access to routes is
+   - Write service classes to perform CRUD restful service calls to the Web API using the http client
+   - Implement URL guarding to only allow access to routes that is permitted
 
 **Tasks that are yet still undone**
 
