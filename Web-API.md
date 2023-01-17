@@ -1,5 +1,5 @@
 ### Steps to set up Web API
-The Angular UI app uses a .net core Web API which is available here: https://github.com/Davearia/OnYerBikeWebApi.git
+The Angular UI app uses a .net core Web API which I developed and is available here: https://github.com/Davearia/OnYerBikeWebApi.git
 
 By running this Web API in Visual Studio on the initial start it will attempt to create and populate a MS SQL server DB instance locally using the setting in: OnYerBikeWebApi\WebApi\appsettings.Development.json
 
