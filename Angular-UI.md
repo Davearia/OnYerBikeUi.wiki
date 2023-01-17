@@ -1,4 +1,4 @@
-So as I'm new to Angular the UI solution was the big challenge for me.
+So as I'm new to Angular the UI solution was quite a challenge for me.
 
 **User functionality achieved so far:**
 
