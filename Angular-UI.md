@@ -16,6 +16,7 @@ So as I'm new to Angular the UI solution was the big challenge for me.
 
 
 **Angular tech learned so far**
+
     - Learned quite a lot of useful Angular CLI commands whilst working with CLI in VS Code
     - Angular decorators
         - Implementing Components and understanding how they work with their Templates
