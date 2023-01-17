@@ -6,3 +6,7 @@ User functionality achieved so far:
    - Sub category
    - Product name
 * View product details
+* Add product to cart from both product list and product details 
+* View and edit cart
+    - Update quantities
+    - Remove products from cart
