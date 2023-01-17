@@ -32,7 +32,11 @@ So as I'm new to Angular the UI solution was the big challenge for me.
    - Write service classes to perform CRUD restful service calls to the Web API
    - Implement URL guarding to only allow access to routes is
 
+**Tasks that are yet still undone**
 
+   - Add admin section
+      - g
+   - Unit testing
 
 
         
