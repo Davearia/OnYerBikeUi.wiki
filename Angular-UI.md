@@ -1,6 +1,7 @@
 So as I'm new to Angular the UI solution was the big challenge for me.
 
-User functionality achieved so far:
+**User functionality achieved so far:**
+
 * View list of all products and filter by:
    - Category
    - Sub category
@@ -12,3 +13,10 @@ User functionality achieved so far:
     - Remove products from cart
 * Place order
     - This puts the order and its order lines into the DB
+
+**Angular tech learned so far**
+    - Learned quite a lot of useful Angular CLI commands whilst working with CLI in VS Code
+    - Angular decorators
+        - Implementing Components and understanding how they work with their Templates
+        - Implementing
+     
