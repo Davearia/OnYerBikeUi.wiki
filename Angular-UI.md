@@ -17,7 +17,18 @@ So as I'm new to Angular the UI solution was the big challenge for me.
 
    - Learned quite a lot of useful Angular CLI commands whilst working with CLI in VS Code
    - Angular decorators
-      - gv
+      - Component: Learning how they work with their Templates
+      - NgModule: Understanding how external and local components are declared in a Module class and how they get used
+      - Injectable: Used to create services and other class types like models to DI into components   
+   - Angular directives
+      - *ngFor
+      - *ngIf
+      - *ngModel
+      - *ngForm
+   - Calling Component events from its Template
+   - 1 and 2 way property/data binding
+
+
         
        
      
