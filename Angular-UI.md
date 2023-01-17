@@ -36,8 +36,16 @@ So as I'm new to Angular the UI solution was the big challenge for me.
 **Tasks that are yet still undone**
 
    - Add admin section
-      - g
+      - Edit/delete
+         - Products
+         - Categories
+         - Sub categories
+      - View orders
    - Unit testing
+
+**Outside of scope**
+   - Creating users and logging a user in
+   
 
 
         
