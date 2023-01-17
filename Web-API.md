@@ -73,3 +73,10 @@ private static void SeedProductData(BikeShopDbContext context, string rootPath)
 }
 ```
 
+So now I have products, categories and sub categories to use in my Angular UI application.
+
+### List of tasks that are yet still undone:
+1. Unit testing
+2. Security on API controllers
+
+
