@@ -10,3 +10,5 @@ User functionality achieved so far:
 * View and edit cart
     - Update quantities
     - Remove products from cart
+* Place order
+    - This puts the order and its order lines into the DB
