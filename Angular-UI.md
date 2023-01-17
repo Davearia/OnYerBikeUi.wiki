@@ -16,7 +16,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
 
 **Angular tech learned so far**
 
-   - Learned quite a lot of useful Angular CLI commands whilst working with CLI in VS Code
+   - Learned quite a lot of useful Angular CLI commands whilst working with the CLI in VS Code
    - Angular decorators
       - Component: Learning how they work with their Templates
       - NgModule: Understanding how external and local components are declared in a Module class and how they get used
@@ -27,7 +27,6 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
       - *ngModel
       - *ngForm
    - Use Angular routing with routing parameters
-   - 
    - Calling Component events from its Template
    - 1 and 2 way property/data binding
    - Use bootstrap and font awesome to give styling to mark up
