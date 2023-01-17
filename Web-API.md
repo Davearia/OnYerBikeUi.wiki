@@ -7,7 +7,7 @@ By running this Web API in Visual Studio on the initial start it will attempt to
     "AppDb": "data source=(local);initial catalog=OnYerBike;Integrated Security=True;Encrypt=False;"
   }`
 
-Edit it accordingly if you want it somewhere other than local. From there you can see in Swagger all the available endpoints.
+Edit it accordingly if you want it somewhere other than local. With the Web API running can see in Swagger all the available endpoints.
 
 ### Designing and implementing an appropriate sample DB
 So the initial data source was the time honoured AdventureWorks, 2019 version to be precise. So I used ef core and created by DB code first creating my DB classes to create the new DB schema I based on some AdventureWorks tables. 
