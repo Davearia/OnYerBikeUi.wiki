@@ -1,4 +1,5 @@
 **Steps to set up Web API**
+
 The Angular UI app uses a .net core Web API which I developed and is available here: https://github.com/Davearia/OnYerBikeWebApi.git
 
 By running this Web API in Visual Studio on the initial start it will attempt to create and populate a MS SQL server DB instance locally using the setting in: OnYerBikeWebApi\WebApi\appsettings.Development.json
@@ -76,7 +77,8 @@ private static void SeedProductData(BikeShopDbContext context, string rootPath)
 
 So now I have products, categories and sub categories to use in my Angular UI application.
 
-### List of tasks that are yet still undone:
+**Tasks that are yet still undone**
+
 1. Unit testing
 2. Security on API controllers
 
