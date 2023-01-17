@@ -14,6 +14,7 @@ So as I'm new to Angular the UI solution was the big challenge for me.
 * Place order
     - This puts the order and its order lines into the DB
 
+
 **Angular tech learned so far**
     - Learned quite a lot of useful Angular CLI commands whilst working with CLI in VS Code
     - Angular decorators
