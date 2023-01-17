@@ -27,6 +27,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
       - *ngModel
       - *ngForm
    - Use Angular routing with routing parameters
+   - Use observables and subscribe to them for the results
    - Calling Component events from its Template
    - 1 and 2 way property/data binding
    - Use bootstrap and font awesome to give styling to mark up
