@@ -43,8 +43,8 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
 
 **Tasks that are yet still undone**
 
-   
    - Unit testing
+   - Functional testing
 
 **Outside of scope**
    - Creating users and logging a user in
