@@ -13,6 +13,10 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
     - Remove products from cart
 * Place order
     - This puts the order and its order lines into the DB
+* Admin section
+    - Edit & update products       
+    - View orders
+    - View order details
 
 **Angular tech learned so far**
 
@@ -39,12 +43,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
 
 **Tasks that are yet still undone**
 
-   - Add admin section
-      - Edit/delete
-         - Products
-         - Categories
-         - Sub categories
-      - View orders
+   
    - Unit testing
 
 **Outside of scope**
