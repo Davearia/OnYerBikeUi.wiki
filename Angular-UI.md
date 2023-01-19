@@ -14,7 +14,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
 * Place order
     - This puts the order and its order lines into the DB
 * Admin section
-    - Edit & update products       
+    - Create & update products       
     - View orders
     - View order details
 
