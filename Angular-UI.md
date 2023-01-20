@@ -35,7 +35,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
    - Add config service to get config from json file to prevent hard coding variable values in code
    - Calling Component events from its Template
    - 1 and 2 way property/data binding
-   - Use bootstrap and font awesome to give styling to mark up
+   - Use bootstrap and font awesome to give a consistent look and feel
    - Write service classes to perform CRUD restful service calls to the Web API using the http client
    - Implement URL guarding to only allow access to routes that is permitted
    - Used ***ngFor** and ***ngForm** to write the order form details Template that enforces validation and upon completion posts the from to its Component
@@ -46,8 +46,6 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
    - Unit testing
    - Functional testing
 
-**Outside of scope**
-   - Creating users and logging a user in
    
 
 
