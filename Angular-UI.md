@@ -17,7 +17,11 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
     - Create & update products       
     - View orders
     - View order details
-
+* User section 
+    - Users table
+        - Filter
+        - Sortable
+        - Paginates
 **Angular tech learned so far**
 
    - Learned quite a lot of useful Angular CLI commands whilst working with the CLI in VS Code
