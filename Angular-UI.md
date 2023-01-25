@@ -19,7 +19,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
     - View order details
 * User section 
     - Users table
-        - Filter
+        - Search filter
         - Sortable
         - Paginates
 
