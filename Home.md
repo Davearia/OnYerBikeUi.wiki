@@ -10,7 +10,7 @@ Having watched quite a few Angular tutorials on Pluralsight, working through an 
 
 Having got a good way through this project in days rather than the weeks I envisaged, I have got to like Angular more along the way. 
 
-Compared to say ASP.NET MVC there a less moving parts in a Angular solution which is always good. Similarly there seems to be less code needed to written in Angular to get the same functionality as you in other languages/technologies.
+Compared to say ASP.NET MVC there a less moving parts in a Angular solution which is always good. Similarly there seems to be less code needed to written in Angular to get the same functionality as you would in other languages/technologies.
 
 I resisted posting of forums so far on this project just to see if I could just "work it out". It must be reasonably intuitive as so far I've managed not to need to do so.
 
