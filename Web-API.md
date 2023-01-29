@@ -79,7 +79,8 @@ So now I have products, categories and sub categories to use in my Angular UI ap
 
 **Tasks that are yet still undone**
 
-1. Unit testing
-2. Security on API controllers
+   - Unit testing: fluent assertions, nUnit and Moq
+   - Load testing: jMeter
+   - Security on API controllers: token based authentication
 
 
