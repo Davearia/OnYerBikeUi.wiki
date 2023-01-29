@@ -46,9 +46,9 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
    - Add config service to get config from json file to prevent hard coding variable values in code
    - Calling Component events from its Template
    - 1 and 2 way property/data binding
-   - Use bootstrap and font awesome to give a consistent look and feel
+   - Use Bootstrap, Angular Material and Font Awesome to give a consistent look and feel
    - Write service classes to perform CRUD restful service calls to the Web API using the http client
-   - Implement URL guarding to only allow access to routes that is permitted
+   - Implement URL guarding to only allow access to routes that is permitted, useful for the admin section of the application
    - Used ***ngFor** and ***ngForm** to write the order form details Template that enforces validation and upon completion posts the from to its Component
    - Learned enough Typescript to allow me to be able to code things such as querying data by using **filter**, **find** and **includes** Typescript methods
 
