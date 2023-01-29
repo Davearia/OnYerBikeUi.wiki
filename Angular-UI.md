@@ -39,6 +39,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
       - Filtering
       - Sorting
       - Paging
+   - Use inheritance in components to have generic dependencies in the parent class to keep these abstracted to make simpler child classes. Such as the UI components and also service components.  
    - Use Angular routing with routing parameters
    - Use observables and subscribe to them for the results
    - Add config service to get config from json file to prevent hard coding variable values in code
