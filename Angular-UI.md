@@ -39,6 +39,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
       - Filtering
       - Sorting
       - Paging
+   - Use multiple module classes to handle specific concerns in the application. Such as routing, Angular Material, models and service etc. They are all get referenced in the main app.module class which makes this class so less cluttered.
    - Use inheritance in components to have generic dependencies in the parent class to keep these abstracted to make simpler child classes. Such as the UI components and also service components.  
    - Use Angular routing with routing parameters
    - Use observables and subscribe to them for the results
