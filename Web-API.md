@@ -2,7 +2,7 @@
 
 The Angular UI app uses a .net core Web API which I developed and is available here: https://github.com/Davearia/OnYerBikeWebApi.git
 
-By running this Web API in Visual Studio on the initial start it will attempt to create and populate a MS SQL server DB instance locally using the setting in: OnYerBikeWebApi\WebApi\appsettings.Development.json
+By running this Web API in Visual Studio on the initial start it will attempt to create the OnYerBike MS SQL server DB instance locally using the setting in: OnYerBikeWebApi\WebApi\appsettings.Development.json
 
 `"ConnectionStrings": {
     "AppDb": "data source=(local);initial catalog=OnYerBike;Integrated Security=True;Encrypt=False;"
@@ -10,7 +10,9 @@ By running this Web API in Visual Studio on the initial start it will attempt to
 
 Edit it accordingly if you want it somewhere other than local. With the Web API running can see in Swagger all the available endpoints.
 
-The Web API uses 0auth2 authentication so all endpoints are secure. The OnYerBikeUi makes this POST call:
+As part of the DB creation process it creates and seeds tables, also as this application uses .net core's identity framework to facilitate JWT token authentication. It will also create and seed the identity tables, creating a super admin user and giving the required roles to them. This allows this Web API to use 0auth2 authentication so all endpoints are secure. 
+
+When the OnYerBikeUi application starts up it makes this POST call to OnYerBikeWebApi:
 ```
 http://localhost:5145/api/Auth/login
 {
@@ -18,6 +20,8 @@ http://localhost:5145/api/Auth/login
   "password": "P@$$w0rd123"
 }
 ```
+It then stores the JWT token from the response to authenticate itself on any API calls.
+
 
 **Designing and implementing an appropriate sample DB**
 
@@ -90,6 +94,5 @@ So now I have products, categories and sub categories to use in my Angular UI ap
 
    - Unit testing: fluent assertions, nUnit and Moq
    - Load testing: jMeter
-   - Security on API controllers: token based authentication
 
 
