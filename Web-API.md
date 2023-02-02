@@ -10,6 +10,15 @@ By running this Web API in Visual Studio on the initial start it will attempt to
 
 Edit it accordingly if you want it somewhere other than local. With the Web API running can see in Swagger all the available endpoints.
 
+The Web API uses 0auth2 authentication so all endpoints are secure. The OnYerBikeUi makes this POST call:
+```
+http://localhost:5145/api/Auth/login
+{
+  "email": "admin@user.com",
+  "password": "P@$$w0rd123"
+}
+```
+
 **Designing and implementing an appropriate sample DB**
 
 So the initial data source was the time honoured AdventureWorks, 2019 version to be precise. So I used ef core and created by DB code first creating my DB classes to create the new DB schema I based on some AdventureWorks tables. 
