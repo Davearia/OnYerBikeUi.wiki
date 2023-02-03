@@ -22,7 +22,7 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
         - Search filter
         - Sortable
         - Paginates
-
+* Login page to get a JWT Token from the Web API to facilitate subsequent calls to the Web API
 **Angular tech learned so far**
 
    - Learned quite a lot of useful Angular CLI commands whilst working with the CLI in VS Code
