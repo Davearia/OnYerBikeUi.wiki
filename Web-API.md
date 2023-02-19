@@ -90,9 +90,5 @@ private static void SeedProductData(BikeShopDbContext context, string rootPath)
 
 So now I have products, categories and sub categories to use in my Angular UI application.
 
-**Tasks that are yet still undone**
-
-   - Unit testing: fluent assertions, nUnit and Moq
-   - Load testing: jMeter
 
 
