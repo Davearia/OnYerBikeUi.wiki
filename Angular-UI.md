@@ -52,12 +52,9 @@ So as I'm new to Angular the UI solution was quite a challenge for me.
    - Implement URL guarding to only allow access to routes that is permitted, useful for the admin section of the application
    - Used ***ngFor** and ***ngForm** to write the order form details Template that enforces validation and upon completion posts the from to its Component
    - Learned enough Typescript to allow me to be able to code things such as querying data by using **filter**, **find** and **includes** Typescript methods
-
-**Tasks that are yet still undone**
-
-   - Unit testing: Karma or Jest
-   - Functional E2E testing: Cypress
-   - Load testing: jMeter
+   - Added interceptors:
+      - Error interceptor - Any http responses such as 401 are handled gracefully
+      - Token interceptor - Request to the Web API need a bearer token this interceptor add the bearer token to all http requests where needed
 
    
 
